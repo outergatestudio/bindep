@@ -1,0 +1,20 @@
+{
+  "name": "outergate/bindep",
+  "description": "Base OG Framework dependencies managed through Composer",
+  "type": "metapackage",
+  "authors": [
+    {
+      "name": "Leonel Loureyro",
+      "email": "leonel@outergate.ar"
+    }
+  ],
+  "require": {
+    "php": "^8.2",
+    "vlucas/phpdotenv": "^5.3",
+    "aws/aws-sdk-php": "^3.305",
+    "phpmailer/phpmailer": "^6.9",
+    "phpoffice/phpspreadsheet": "^3.5",
+    "guzzlehttp/guzzle": "^7.9",
+    "ext-gd": "*"
+  }
+}
